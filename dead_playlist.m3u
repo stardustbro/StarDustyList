@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://www.epgshare01.online/epg/epgshare01.xml.gz"
+
+; DEAD: HLS URI probes failed: HLS URI probes failed: HTTP 403
+#EXTINF:-1 tvg-id="24Horas.es@SD" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="News;Public",Canal 24 Horas (720p)
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+
+; DEAD: HLS URI probes failed: HTTP 404
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Arab Emirates",Peace TV Chinese (1080p)
+https://list.iptvcat.com/my_list/s/921AB2A025FBD15B9E1BFAF73754D16A.m3u8
+
+; DEAD: HLS URI probes failed: HTTP 404
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Arab Emirates",Peace TV English (1080p)
+https://list.iptvcat.com/my_list/s/34556EFC177E6868EA921990F2847DBC.m3u8
